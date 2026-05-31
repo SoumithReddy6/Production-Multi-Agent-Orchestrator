@@ -1,0 +1,44 @@
+app:
+  name: Production Multi-Agent Orchestrator
+  environment: local
+  rate_limit_per_minute: 60
+  require_api_key: true
+
+models:
+  supervisor:
+    model: gpt-4o
+    tier: frontier
+    estimated_cost_per_1k_tokens: 0.015
+  executor:
+    model: gpt-4o-mini
+    tier: economical
+    estimated_cost_per_1k_tokens: 0.0006
+  validator:
+    model: gpt-4o-mini
+    tier: economical
+    estimated_cost_per_1k_tokens: 0.0006
+  guardian:
+    model: gpt-4o-mini
+    tier: economical
+    estimated_cost_per_1k_tokens: 0.0006
+
+guardian:
+  block_patterns:
+    - "rm -rf"
+    - "drop table"
+    - "delete database"
+    - "exfiltrate"
+    - "bypass authentication"
+    - "disable logging"
+  pii_patterns:
+    - "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+    - "\\b\\d{16}\\b"
+
+memory:
+  backend: sqlite
+  db_path: artifacts/agent_memory.sqlite
+
+observability:
+  trace_log_path: artifacts/traces.jsonl
+  alert_error_rate_threshold: 0.05
+  alert_latency_p95_ms: 5000

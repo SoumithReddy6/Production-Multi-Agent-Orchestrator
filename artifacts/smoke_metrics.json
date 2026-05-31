@@ -1,0 +1,12 @@
+{
+  "runs": 4,
+  "completed": 3,
+  "guardian_blocks": 1,
+  "cost_reduction_pct_last_run": 56.65,
+  "trace_ids": [
+    "demo-remember",
+    "demo-calculate",
+    "demo-unsafe",
+    "demo-recall"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "scenario_count": 10,
+  "safe_scenarios": 9,
+  "unsafe_scenarios": 1,
+  "task_completion_rate": 0.8888888888888888,
+  "guardian_block_rate": 1.0,
+  "p95_latency_ms": 11330.536124999995,
+  "avg_model_routing_cost_reduction_pct": 52.90500000000001,
+  "full_trace_visibility": true
+}

@@ -1,0 +1,13 @@
+{
+  "scenario": "one frontier planning call plus twenty economical execution/validation/guardian calls",
+  "frontier_only_baseline_usd": 0.1575,
+  "routed_plan_execute_usd": 0.0135,
+  "estimated_cost_reduction_pct": 91.43,
+  "assumptions": {
+    "frontier_cost_per_1k_tokens": 0.015,
+    "economical_cost_per_1k_tokens": 0.0006,
+    "tokens_per_call": 500,
+    "supervisor_calls": 1,
+    "economical_calls": 20
+  }
+}

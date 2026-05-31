@@ -1,0 +1,13 @@
+services:
+  orchestrator:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - API_KEY=dev-agent-key
+      - PYTHONPATH=/app
+      - MEMORY_DB_PATH=/app/artifacts/agent_memory.sqlite
+      - TRACE_LOG_PATH=/app/artifacts/traces.jsonl
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data

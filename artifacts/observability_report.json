@@ -1,0 +1,12 @@
+{
+  "event_count": 4992,
+  "component_counts": {
+    "supervisor": 658,
+    "guardian": 1838,
+    "researcher": 846,
+    "executor": 334,
+    "validator": 658,
+    "orchestrator": 658
+  },
+  "trace_log": "/Users/soumith/Library/Mobile Documents/iCloud~md~obsidian/Documents/Soumith/Production-Multi-Agent-Orchestrator/artifacts/traces.jsonl"
+}
