@@ -158,20 +158,6 @@ scripts/                  smoke, eval, MCP, observability, cost simulation
 tests/                    unit and integration tests
 ```
 
-## Deployment
 
-Railway and Fly.io are preconfigured.
 
-```bash
-railway up
-```
 
-or:
-
-```bash
-fly launch
-fly secrets set API_KEY=your-production-key
-fly deploy
-```
-
-After deployment, update the live demo link at the top of this README.
